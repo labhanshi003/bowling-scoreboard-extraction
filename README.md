@@ -30,7 +30,6 @@ The system follows these steps:
 
 ## Project Structure
 
-```text
 scoreboard_extraction/
 │
 ├── main.py
@@ -42,7 +41,6 @@ scoreboard_extraction/
 │   └── scoreboard_data.csv
 ├── requirements.txt
 └── README.md
-````
 
 ## Installation
 
