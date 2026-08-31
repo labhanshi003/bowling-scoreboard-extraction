@@ -46,9 +46,9 @@ scoreboard_extraction/
 
 Create and activate a virtual environment:
 
-```bash
+````bash
 python -m venv venv
-```
+````
 
 Windows:
 
