@@ -1,5 +1,3 @@
-`README.md` mein ye paste karo:
-
 ````markdown
 # Bowling Scoreboard Data Extraction
 
