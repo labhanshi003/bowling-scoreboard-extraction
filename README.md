@@ -46,27 +46,20 @@ scoreboard_extraction/
 
 Create and activate a virtual environment:
 
-````bash
+
 python -m venv venv
-````
 
 Windows:
 
-```bash
 venv\Scripts\activate
-```
 
 Install dependencies:
 
-```bash
 pip install -r requirements.txt
-```
 
 ## Run
 
-```bash
 python main.py --video input/bowling_scoreboard.mp4
-```
 
 ## Output
 
@@ -78,7 +71,7 @@ The program generates:
 
 ## Sample Output
 
-```text
+
 FINAL SCOREBOARD
 
 Player J
