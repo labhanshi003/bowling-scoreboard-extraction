@@ -1,0 +1,4748 @@
+[
+    {
+        "timestamp": "00s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "00s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "00s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "00s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.916
+    },
+    {
+        "timestamp": "00s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.666
+    },
+    {
+        "timestamp": "00s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.765
+    },
+    {
+        "timestamp": "00s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.906
+    },
+    {
+        "timestamp": "00s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.996
+    },
+    {
+        "timestamp": "00s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "00s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "00s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.948
+    },
+    {
+        "timestamp": "00s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.94
+    },
+    {
+        "timestamp": "00s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "00s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "00s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.766
+    },
+    {
+        "timestamp": "00s",
+        "player": "T",
+        "frame": 3,
+        "score": 8,
+        "confidence": 0.889
+    },
+    {
+        "timestamp": "00s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "00s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "00s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.906
+    },
+    {
+        "timestamp": "01s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "01s",
+        "player": "J",
+        "frame": 3,
+        "score": 74,
+        "confidence": 0.624
+    },
+    {
+        "timestamp": "01s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.965
+    },
+    {
+        "timestamp": "01s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.82
+    },
+    {
+        "timestamp": "01s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.723
+    },
+    {
+        "timestamp": "01s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.751
+    },
+    {
+        "timestamp": "01s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.952
+    },
+    {
+        "timestamp": "01s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "01s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "01s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "01s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.994
+    },
+    {
+        "timestamp": "01s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.997
+    },
+    {
+        "timestamp": "01s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.89
+    },
+    {
+        "timestamp": "01s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "01s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "01s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.522
+    },
+    {
+        "timestamp": "01s",
+        "player": "T",
+        "frame": 3,
+        "score": 8,
+        "confidence": 0.885
+    },
+    {
+        "timestamp": "01s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "01s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 0.849
+    },
+    {
+        "timestamp": "02s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "02s",
+        "player": "J",
+        "frame": 3,
+        "score": 74,
+        "confidence": 0.687
+    },
+    {
+        "timestamp": "02s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.53
+    },
+    {
+        "timestamp": "02s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.815
+    },
+    {
+        "timestamp": "02s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.638
+    },
+    {
+        "timestamp": "02s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "02s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "02s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.993
+    },
+    {
+        "timestamp": "02s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "02s",
+        "player": "P",
+        "frame": 1,
+        "score": 20,
+        "confidence": 0.543
+    },
+    {
+        "timestamp": "02s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.592
+    },
+    {
+        "timestamp": "02s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "02s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "02s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.775
+    },
+    {
+        "timestamp": "02s",
+        "player": "T",
+        "frame": 3,
+        "score": 8,
+        "confidence": 0.778
+    },
+    {
+        "timestamp": "02s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "02s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "02s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.561
+    },
+    {
+        "timestamp": "03s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "03s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "03s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "03s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.947
+    },
+    {
+        "timestamp": "03s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.636
+    },
+    {
+        "timestamp": "03s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.593
+    },
+    {
+        "timestamp": "03s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.938
+    },
+    {
+        "timestamp": "03s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.568
+    },
+    {
+        "timestamp": "03s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "03s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "03s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.994
+    },
+    {
+        "timestamp": "03s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.829
+    },
+    {
+        "timestamp": "03s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "03s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "03s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.518
+    },
+    {
+        "timestamp": "03s",
+        "player": "T",
+        "frame": 3,
+        "score": 8,
+        "confidence": 0.908
+    },
+    {
+        "timestamp": "03s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "03s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 0.766
+    },
+    {
+        "timestamp": "03s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.778
+    },
+    {
+        "timestamp": "08s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "08s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "08s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "08s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.841
+    },
+    {
+        "timestamp": "08s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.783
+    },
+    {
+        "timestamp": "08s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.95
+    },
+    {
+        "timestamp": "08s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "08s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "08s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.522
+    },
+    {
+        "timestamp": "08s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.994
+    },
+    {
+        "timestamp": "08s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.878
+    },
+    {
+        "timestamp": "08s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "08s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "08s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.891
+    },
+    {
+        "timestamp": "08s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "08s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 0.938
+    },
+    {
+        "timestamp": "08s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.763
+    },
+    {
+        "timestamp": "09s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "09s",
+        "player": "J",
+        "frame": 3,
+        "score": 74,
+        "confidence": 0.735
+    },
+    {
+        "timestamp": "09s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.759
+    },
+    {
+        "timestamp": "09s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.925
+    },
+    {
+        "timestamp": "09s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.524
+    },
+    {
+        "timestamp": "09s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.946
+    },
+    {
+        "timestamp": "09s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "09s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "09s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "09s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "09s",
+        "player": "P",
+        "frame": 1,
+        "score": 20,
+        "confidence": 0.575
+    },
+    {
+        "timestamp": "09s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.914
+    },
+    {
+        "timestamp": "09s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "09s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "09s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.677
+    },
+    {
+        "timestamp": "09s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.548
+    },
+    {
+        "timestamp": "09s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "09s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "09s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "10s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "10s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 0.564
+    },
+    {
+        "timestamp": "10s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "10s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.955
+    },
+    {
+        "timestamp": "10s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.507
+    },
+    {
+        "timestamp": "10s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "10s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "10s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.983
+    },
+    {
+        "timestamp": "10s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.624
+    },
+    {
+        "timestamp": "10s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "10s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "10s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.54
+    },
+    {
+        "timestamp": "10s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.579
+    },
+    {
+        "timestamp": "10s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "10s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "10s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.693
+    },
+    {
+        "timestamp": "11s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "11s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 0.522
+    },
+    {
+        "timestamp": "11s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.691
+    },
+    {
+        "timestamp": "11s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.939
+    },
+    {
+        "timestamp": "11s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.847
+    },
+    {
+        "timestamp": "11s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.598
+    },
+    {
+        "timestamp": "11s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.949
+    },
+    {
+        "timestamp": "11s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "11s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.98
+    },
+    {
+        "timestamp": "11s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "11s",
+        "player": "P",
+        "frame": 1,
+        "score": 2,
+        "confidence": 0.691
+    },
+    {
+        "timestamp": "11s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.62
+    },
+    {
+        "timestamp": "11s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "11s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "11s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.537
+    },
+    {
+        "timestamp": "11s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.616
+    },
+    {
+        "timestamp": "11s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "11s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "11s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.774
+    },
+    {
+        "timestamp": "12s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "12s",
+        "player": "J",
+        "frame": 3,
+        "score": 74,
+        "confidence": 0.535
+    },
+    {
+        "timestamp": "12s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.794
+    },
+    {
+        "timestamp": "12s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.939
+    },
+    {
+        "timestamp": "12s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.787
+    },
+    {
+        "timestamp": "12s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.52
+    },
+    {
+        "timestamp": "12s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "12s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.993
+    },
+    {
+        "timestamp": "12s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.994
+    },
+    {
+        "timestamp": "12s",
+        "player": "P",
+        "frame": 1,
+        "score": 20,
+        "confidence": 0.537
+    },
+    {
+        "timestamp": "12s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.896
+    },
+    {
+        "timestamp": "12s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "12s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "12s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.931
+    },
+    {
+        "timestamp": "12s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "12s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 0.629
+    },
+    {
+        "timestamp": "12s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.856
+    },
+    {
+        "timestamp": "13s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "13s",
+        "player": "J",
+        "frame": 3,
+        "score": 74,
+        "confidence": 0.594
+    },
+    {
+        "timestamp": "13s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "13s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.916
+    },
+    {
+        "timestamp": "13s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.657
+    },
+    {
+        "timestamp": "13s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.616
+    },
+    {
+        "timestamp": "13s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "13s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.957
+    },
+    {
+        "timestamp": "13s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.974
+    },
+    {
+        "timestamp": "13s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.846
+    },
+    {
+        "timestamp": "13s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "13s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "13s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.769
+    },
+    {
+        "timestamp": "13s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.919
+    },
+    {
+        "timestamp": "13s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "13s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "13s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.76
+    },
+    {
+        "timestamp": "14s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "14s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "14s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "14s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.94
+    },
+    {
+        "timestamp": "14s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.763
+    },
+    {
+        "timestamp": "14s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.613
+    },
+    {
+        "timestamp": "14s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.958
+    },
+    {
+        "timestamp": "14s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "14s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "14s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.996
+    },
+    {
+        "timestamp": "14s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.996
+    },
+    {
+        "timestamp": "14s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "14s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.665
+    },
+    {
+        "timestamp": "14s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "14s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "14s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.626
+    },
+    {
+        "timestamp": "14s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.933
+    },
+    {
+        "timestamp": "14s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "14s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "14s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.662
+    },
+    {
+        "timestamp": "15s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "15s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "15s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "15s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.821
+    },
+    {
+        "timestamp": "15s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.793
+    },
+    {
+        "timestamp": "15s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.929
+    },
+    {
+        "timestamp": "15s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.586
+    },
+    {
+        "timestamp": "15s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 0.885
+    },
+    {
+        "timestamp": "15s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "15s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "15s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.989
+    },
+    {
+        "timestamp": "15s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "15s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "15s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.704
+    },
+    {
+        "timestamp": "15s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.946
+    },
+    {
+        "timestamp": "15s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "15s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "15s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.756
+    },
+    {
+        "timestamp": "16s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "16s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "16s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.831
+    },
+    {
+        "timestamp": "16s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.942
+    },
+    {
+        "timestamp": "16s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.724
+    },
+    {
+        "timestamp": "16s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.517
+    },
+    {
+        "timestamp": "16s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.96
+    },
+    {
+        "timestamp": "16s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "16s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "16s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.992
+    },
+    {
+        "timestamp": "16s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "16s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "16s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.917
+    },
+    {
+        "timestamp": "16s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "16s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "16s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.548
+    },
+    {
+        "timestamp": "16s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.503
+    },
+    {
+        "timestamp": "16s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "16s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "16s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.788
+    },
+    {
+        "timestamp": "17s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "17s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "17s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "17s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.931
+    },
+    {
+        "timestamp": "17s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.755
+    },
+    {
+        "timestamp": "17s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.743
+    },
+    {
+        "timestamp": "17s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "17s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.992
+    },
+    {
+        "timestamp": "17s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.992
+    },
+    {
+        "timestamp": "17s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.64
+    },
+    {
+        "timestamp": "17s",
+        "player": "P",
+        "frame": 1,
+        "score": 20,
+        "confidence": 0.62
+    },
+    {
+        "timestamp": "17s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.793
+    },
+    {
+        "timestamp": "17s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "17s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "17s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.568
+    },
+    {
+        "timestamp": "17s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.647
+    },
+    {
+        "timestamp": "17s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "17s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 0.987
+    },
+    {
+        "timestamp": "17s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.692
+    },
+    {
+        "timestamp": "18s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "18s",
+        "player": "J",
+        "frame": 3,
+        "score": 74,
+        "confidence": 0.601
+    },
+    {
+        "timestamp": "18s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "18s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.924
+    },
+    {
+        "timestamp": "18s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.769
+    },
+    {
+        "timestamp": "18s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.623
+    },
+    {
+        "timestamp": "18s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.964
+    },
+    {
+        "timestamp": "18s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "18s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "18s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "18s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.991
+    },
+    {
+        "timestamp": "18s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.736
+    },
+    {
+        "timestamp": "18s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "18s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "18s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.516
+    },
+    {
+        "timestamp": "18s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.954
+    },
+    {
+        "timestamp": "18s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "18s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "18s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.807
+    },
+    {
+        "timestamp": "19s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "19s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "19s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.884
+    },
+    {
+        "timestamp": "19s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.852
+    },
+    {
+        "timestamp": "19s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.704
+    },
+    {
+        "timestamp": "19s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.949
+    },
+    {
+        "timestamp": "19s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.983
+    },
+    {
+        "timestamp": "19s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "19s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "19s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.994
+    },
+    {
+        "timestamp": "19s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.994
+    },
+    {
+        "timestamp": "19s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.937
+    },
+    {
+        "timestamp": "19s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "19s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "19s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.953
+    },
+    {
+        "timestamp": "19s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "19s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "19s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.8
+    },
+    {
+        "timestamp": "20s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "20s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "20s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "20s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.946
+    },
+    {
+        "timestamp": "20s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.567
+    },
+    {
+        "timestamp": "20s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.951
+    },
+    {
+        "timestamp": "20s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.976
+    },
+    {
+        "timestamp": "20s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "20s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "20s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "20s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.794
+    },
+    {
+        "timestamp": "20s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.886
+    },
+    {
+        "timestamp": "20s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "20s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "20s",
+        "player": "T",
+        "frame": 1,
+        "score": 611,
+        "confidence": 0.591
+    },
+    {
+        "timestamp": "20s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "20s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "20s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.614
+    },
+    {
+        "timestamp": "21s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "21s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "21s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.99
+    },
+    {
+        "timestamp": "21s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.833
+    },
+    {
+        "timestamp": "21s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.791
+    },
+    {
+        "timestamp": "21s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.638
+    },
+    {
+        "timestamp": "21s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "21s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.59
+    },
+    {
+        "timestamp": "21s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "21s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.753
+    },
+    {
+        "timestamp": "21s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "21s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "21s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.91
+    },
+    {
+        "timestamp": "21s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "21s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 0.648
+    },
+    {
+        "timestamp": "21s",
+        "player": "T",
+        "frame": 3,
+        "score": 3,
+        "confidence": 0.838
+    },
+    {
+        "timestamp": "22s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "22s",
+        "player": "J",
+        "frame": 3,
+        "score": 74,
+        "confidence": 0.666
+    },
+    {
+        "timestamp": "22s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.577
+    },
+    {
+        "timestamp": "22s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.826
+    },
+    {
+        "timestamp": "22s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.758
+    },
+    {
+        "timestamp": "22s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.744
+    },
+    {
+        "timestamp": "22s",
+        "player": "V",
+        "frame": 2,
+        "score": 8371,
+        "confidence": 0.953
+    },
+    {
+        "timestamp": "22s",
+        "player": "V",
+        "frame": 4,
+        "score": 81,
+        "confidence": 0.571
+    },
+    {
+        "timestamp": "22s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "22s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "22s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.99
+    },
+    {
+        "timestamp": "22s",
+        "player": "P",
+        "frame": 1,
+        "score": 20,
+        "confidence": 0.586
+    },
+    {
+        "timestamp": "22s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.892
+    },
+    {
+        "timestamp": "22s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "22s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "22s",
+        "player": "T",
+        "frame": 3,
+        "score": 813,
+        "confidence": 0.943
+    },
+    {
+        "timestamp": "22s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "22s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 0.98
+    },
+    {
+        "timestamp": "23s",
+        "player": "P",
+        "frame": 7,
+        "score": 5,
+        "confidence": 0.871
+    },
+    {
+        "timestamp": "25s",
+        "player": "P",
+        "frame": 6,
+        "score": 1,
+        "confidence": 0.511
+    },
+    {
+        "timestamp": "27s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "27s",
+        "player": "J",
+        "frame": 4,
+        "score": 714,
+        "confidence": 0.667
+    },
+    {
+        "timestamp": "27s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "27s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "27s",
+        "player": "J",
+        "frame": 3,
+        "score": 27,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "27s",
+        "player": "J",
+        "frame": 4,
+        "score": 31,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "27s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "27s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.834
+    },
+    {
+        "timestamp": "27s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.989
+    },
+    {
+        "timestamp": "27s",
+        "player": "P",
+        "frame": 2,
+        "score": 4,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "27s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 0.546
+    },
+    {
+        "timestamp": "27s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "27s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "27s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.946
+    },
+    {
+        "timestamp": "27s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "27s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 0.578
+    },
+    {
+        "timestamp": "27s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "27s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "27s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "28s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "28s",
+        "player": "J",
+        "frame": 4,
+        "score": 714,
+        "confidence": 0.559
+    },
+    {
+        "timestamp": "28s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "28s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "28s",
+        "player": "J",
+        "frame": 3,
+        "score": 27,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "28s",
+        "player": "J",
+        "frame": 4,
+        "score": 31,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "28s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "28s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.77
+    },
+    {
+        "timestamp": "28s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.992
+    },
+    {
+        "timestamp": "28s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.933
+    },
+    {
+        "timestamp": "28s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "28s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "28s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.955
+    },
+    {
+        "timestamp": "28s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "28s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "28s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.996
+    },
+    {
+        "timestamp": "28s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "29s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "29s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "29s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "29s",
+        "player": "J",
+        "frame": 3,
+        "score": 27,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "29s",
+        "player": "J",
+        "frame": 4,
+        "score": 31,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "29s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "29s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.993
+    },
+    {
+        "timestamp": "29s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.989
+    },
+    {
+        "timestamp": "29s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.83
+    },
+    {
+        "timestamp": "29s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "29s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "29s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.758
+    },
+    {
+        "timestamp": "29s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "29s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 0.979
+    },
+    {
+        "timestamp": "29s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.992
+    },
+    {
+        "timestamp": "29s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "30s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "30s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "30s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "30s",
+        "player": "J",
+        "frame": 3,
+        "score": 27,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "30s",
+        "player": "J",
+        "frame": 4,
+        "score": 31,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "30s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "30s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.833
+    },
+    {
+        "timestamp": "30s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "30s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "30s",
+        "player": "P",
+        "frame": 1,
+        "score": 20,
+        "confidence": 0.613
+    },
+    {
+        "timestamp": "30s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "30s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "30s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.915
+    },
+    {
+        "timestamp": "30s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "30s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "30s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.628
+    },
+    {
+        "timestamp": "30s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "31s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "31s",
+        "player": "J",
+        "frame": 4,
+        "score": 714,
+        "confidence": 0.527
+    },
+    {
+        "timestamp": "31s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "31s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "31s",
+        "player": "J",
+        "frame": 3,
+        "score": 27,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "31s",
+        "player": "J",
+        "frame": 4,
+        "score": 31,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "31s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "31s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "31s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.986
+    },
+    {
+        "timestamp": "31s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "31s",
+        "player": "P",
+        "frame": 1,
+        "score": 2,
+        "confidence": 0.509
+    },
+    {
+        "timestamp": "31s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "31s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "31s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.959
+    },
+    {
+        "timestamp": "31s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "31s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "31s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.997
+    },
+    {
+        "timestamp": "31s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "32s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "32s",
+        "player": "J",
+        "frame": 4,
+        "score": 714,
+        "confidence": 0.541
+    },
+    {
+        "timestamp": "32s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "32s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "32s",
+        "player": "J",
+        "frame": 3,
+        "score": 27,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "32s",
+        "player": "J",
+        "frame": 4,
+        "score": 31,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "32s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "32s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.774
+    },
+    {
+        "timestamp": "32s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.992
+    },
+    {
+        "timestamp": "32s",
+        "player": "P",
+        "frame": 2,
+        "score": 4,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "32s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 0.581
+    },
+    {
+        "timestamp": "32s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.532
+    },
+    {
+        "timestamp": "32s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "32s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 0.521
+    },
+    {
+        "timestamp": "32s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.942
+    },
+    {
+        "timestamp": "32s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "32s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.862
+    },
+    {
+        "timestamp": "32s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "33s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "33s",
+        "player": "J",
+        "frame": 4,
+        "score": 714,
+        "confidence": 0.515
+    },
+    {
+        "timestamp": "33s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "33s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "33s",
+        "player": "J",
+        "frame": 3,
+        "score": 27,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "33s",
+        "player": "J",
+        "frame": 4,
+        "score": 31,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "33s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "33s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.938
+    },
+    {
+        "timestamp": "33s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "33s",
+        "player": "P",
+        "frame": 2,
+        "score": 4,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "33s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 0.901
+    },
+    {
+        "timestamp": "33s",
+        "player": "P",
+        "frame": 1,
+        "score": 2,
+        "confidence": 0.57
+    },
+    {
+        "timestamp": "33s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "33s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "33s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.959
+    },
+    {
+        "timestamp": "33s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "33s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "33s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "33s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "34s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "34s",
+        "player": "J",
+        "frame": 4,
+        "score": 714,
+        "confidence": 0.576
+    },
+    {
+        "timestamp": "34s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "34s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "34s",
+        "player": "J",
+        "frame": 3,
+        "score": 27,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "34s",
+        "player": "J",
+        "frame": 4,
+        "score": 31,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "34s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "34s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.824
+    },
+    {
+        "timestamp": "34s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.997
+    },
+    {
+        "timestamp": "34s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.983
+    },
+    {
+        "timestamp": "34s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.561
+    },
+    {
+        "timestamp": "34s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "34s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "34s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.501
+    },
+    {
+        "timestamp": "34s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "34s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "34s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "34s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "35s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "35s",
+        "player": "J",
+        "frame": 4,
+        "score": 714,
+        "confidence": 0.565
+    },
+    {
+        "timestamp": "35s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "35s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "35s",
+        "player": "J",
+        "frame": 3,
+        "score": 27,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "35s",
+        "player": "J",
+        "frame": 4,
+        "score": 31,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "35s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "35s",
+        "player": "V",
+        "frame": 3,
+        "score": 19,
+        "confidence": 0.834
+    },
+    {
+        "timestamp": "35s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 0.991
+    },
+    {
+        "timestamp": "35s",
+        "player": "P",
+        "frame": 2,
+        "score": 479,
+        "confidence": 0.944
+    },
+    {
+        "timestamp": "35s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.574
+    },
+    {
+        "timestamp": "35s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "35s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "35s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.967
+    },
+    {
+        "timestamp": "35s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 0.961
+    },
+    {
+        "timestamp": "35s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "35s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.996
+    },
+    {
+        "timestamp": "35s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "36s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "36s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "36s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.892
+    },
+    {
+        "timestamp": "36s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.621
+    },
+    {
+        "timestamp": "36s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.57
+    },
+    {
+        "timestamp": "36s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "36s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "36s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "36s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "36s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "36s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.958
+    },
+    {
+        "timestamp": "36s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "36s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "36s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.994
+    },
+    {
+        "timestamp": "36s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "39s",
+        "player": "P",
+        "frame": 9,
+        "score": 6,
+        "confidence": 0.744
+    },
+    {
+        "timestamp": "43s",
+        "player": "V",
+        "frame": 5,
+        "score": 0,
+        "confidence": 0.946
+    },
+    {
+        "timestamp": "43s",
+        "player": "P",
+        "frame": 9,
+        "score": 2,
+        "confidence": 0.652
+    },
+    {
+        "timestamp": "44s",
+        "player": "P",
+        "frame": 8,
+        "score": 2,
+        "confidence": 0.889
+    },
+    {
+        "timestamp": "45s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "45s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.677
+    },
+    {
+        "timestamp": "45s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.915
+    },
+    {
+        "timestamp": "45s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.722
+    },
+    {
+        "timestamp": "45s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.748
+    },
+    {
+        "timestamp": "45s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "45s",
+        "player": "V",
+        "frame": 2,
+        "score": 11,
+        "confidence": 0.787
+    },
+    {
+        "timestamp": "45s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "45s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 0.517
+    },
+    {
+        "timestamp": "45s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "45s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "45s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.925
+    },
+    {
+        "timestamp": "45s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "45s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "45s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "45s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "46s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "46s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "46s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.902
+    },
+    {
+        "timestamp": "46s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.543
+    },
+    {
+        "timestamp": "46s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "46s",
+        "player": "V",
+        "frame": 2,
+        "score": 11,
+        "confidence": 0.554
+    },
+    {
+        "timestamp": "46s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "46s",
+        "player": "P",
+        "frame": 2,
+        "score": 4,
+        "confidence": 0.739
+    },
+    {
+        "timestamp": "46s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 0.986
+    },
+    {
+        "timestamp": "46s",
+        "player": "P",
+        "frame": 1,
+        "score": 20,
+        "confidence": 0.502
+    },
+    {
+        "timestamp": "46s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.522
+    },
+    {
+        "timestamp": "46s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "46s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "46s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.94
+    },
+    {
+        "timestamp": "46s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "46s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.997
+    },
+    {
+        "timestamp": "46s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "47s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "47s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 0.566
+    },
+    {
+        "timestamp": "47s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 0.765
+    },
+    {
+        "timestamp": "47s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.773
+    },
+    {
+        "timestamp": "47s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.73
+    },
+    {
+        "timestamp": "47s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.554
+    },
+    {
+        "timestamp": "47s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "47s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "47s",
+        "player": "P",
+        "frame": 2,
+        "score": 4,
+        "confidence": 0.634
+    },
+    {
+        "timestamp": "47s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "47s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "47s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "47s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.551
+    },
+    {
+        "timestamp": "47s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "47s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "47s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.992
+    },
+    {
+        "timestamp": "47s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "48s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "48s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 0.522
+    },
+    {
+        "timestamp": "48s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "48s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.947
+    },
+    {
+        "timestamp": "48s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.741
+    },
+    {
+        "timestamp": "48s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.835
+    },
+    {
+        "timestamp": "48s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "48s",
+        "player": "V",
+        "frame": 2,
+        "score": 11,
+        "confidence": 0.886
+    },
+    {
+        "timestamp": "48s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "48s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "48s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.611
+    },
+    {
+        "timestamp": "48s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "48s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "48s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.974
+    },
+    {
+        "timestamp": "48s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 0.795
+    },
+    {
+        "timestamp": "48s",
+        "player": "T",
+        "frame": 1,
+        "score": 7,
+        "confidence": 0.568
+    },
+    {
+        "timestamp": "48s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "48s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.997
+    },
+    {
+        "timestamp": "48s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "53s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "53s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "53s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.831
+    },
+    {
+        "timestamp": "53s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.722
+    },
+    {
+        "timestamp": "53s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "53s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "53s",
+        "player": "P",
+        "frame": 2,
+        "score": 4,
+        "confidence": 0.648
+    },
+    {
+        "timestamp": "53s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 0.534
+    },
+    {
+        "timestamp": "53s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "53s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "53s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.939
+    },
+    {
+        "timestamp": "53s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "53s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "53s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.996
+    },
+    {
+        "timestamp": "53s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "54s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "54s",
+        "player": "J",
+        "frame": 4,
+        "score": 74,
+        "confidence": 0.527
+    },
+    {
+        "timestamp": "54s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "54s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.825
+    },
+    {
+        "timestamp": "54s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.731
+    },
+    {
+        "timestamp": "54s",
+        "player": "V",
+        "frame": 5,
+        "score": 9,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "54s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "54s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "54s",
+        "player": "P",
+        "frame": 2,
+        "score": 4,
+        "confidence": 0.567
+    },
+    {
+        "timestamp": "54s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 0.579
+    },
+    {
+        "timestamp": "54s",
+        "player": "P",
+        "frame": 2,
+        "score": 39,
+        "confidence": 0.546
+    },
+    {
+        "timestamp": "54s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "54s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "54s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.952
+    },
+    {
+        "timestamp": "54s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 0.59
+    },
+    {
+        "timestamp": "54s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "54s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.801
+    },
+    {
+        "timestamp": "54s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "55s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "55s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "55s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.916
+    },
+    {
+        "timestamp": "55s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.784
+    },
+    {
+        "timestamp": "55s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.694
+    },
+    {
+        "timestamp": "55s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "55s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "55s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "55s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "55s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 0.652
+    },
+    {
+        "timestamp": "55s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.922
+    },
+    {
+        "timestamp": "55s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "55s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "55s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.996
+    },
+    {
+        "timestamp": "55s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "56s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "56s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "56s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.918
+    },
+    {
+        "timestamp": "56s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.676
+    },
+    {
+        "timestamp": "56s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.938
+    },
+    {
+        "timestamp": "56s",
+        "player": "V",
+        "frame": 5,
+        "score": 9,
+        "confidence": 0.991
+    },
+    {
+        "timestamp": "56s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "56s",
+        "player": "V",
+        "frame": 2,
+        "score": 11,
+        "confidence": 0.569
+    },
+    {
+        "timestamp": "56s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "56s",
+        "player": "P",
+        "frame": 2,
+        "score": 4,
+        "confidence": 0.672
+    },
+    {
+        "timestamp": "56s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 0.934
+    },
+    {
+        "timestamp": "56s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "56s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "56s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.976
+    },
+    {
+        "timestamp": "56s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "56s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "56s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.995
+    },
+    {
+        "timestamp": "56s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "57s",
+        "player": "J",
+        "frame": 2,
+        "score": 5,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "57s",
+        "player": "J",
+        "frame": 1,
+        "score": 15,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "57s",
+        "player": "J",
+        "frame": 2,
+        "score": 20,
+        "confidence": 0.924
+    },
+    {
+        "timestamp": "57s",
+        "player": "J",
+        "frame": 3,
+        "score": 2,
+        "confidence": 0.743
+    },
+    {
+        "timestamp": "57s",
+        "player": "J",
+        "frame": 4,
+        "score": 3,
+        "confidence": 0.589
+    },
+    {
+        "timestamp": "57s",
+        "player": "V",
+        "frame": 1,
+        "score": 8,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "57s",
+        "player": "V",
+        "frame": 4,
+        "score": 28,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "57s",
+        "player": "P",
+        "frame": 3,
+        "score": 9,
+        "confidence": 0.557
+    },
+    {
+        "timestamp": "57s",
+        "player": "P",
+        "frame": 1,
+        "score": 2,
+        "confidence": 0.532
+    },
+    {
+        "timestamp": "57s",
+        "player": "P",
+        "frame": 3,
+        "score": 48,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "57s",
+        "player": "P",
+        "frame": 4,
+        "score": 54,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "57s",
+        "player": "T",
+        "frame": 1,
+        "score": 61,
+        "confidence": 0.951
+    },
+    {
+        "timestamp": "57s",
+        "player": "T",
+        "frame": 2,
+        "score": 1,
+        "confidence": 1.0
+    },
+    {
+        "timestamp": "57s",
+        "player": "T",
+        "frame": 2,
+        "score": 25,
+        "confidence": 0.999
+    },
+    {
+        "timestamp": "57s",
+        "player": "T",
+        "frame": 3,
+        "score": 33,
+        "confidence": 0.998
+    },
+    {
+        "timestamp": "57s",
+        "player": "T",
+        "frame": 4,
+        "score": 40,
+        "confidence": 0.999
+    }
+]

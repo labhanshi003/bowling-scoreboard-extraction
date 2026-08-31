@@ -1,0 +1,85 @@
+{
+    "J": {
+        "1": {
+            "score": 15,
+            "votes": 8,
+            "total_observations": 38
+        },
+        "2": {
+            "score": 20,
+            "votes": 8,
+            "total_observations": 38
+        },
+        "3": {
+            "score": 2,
+            "votes": 6,
+            "total_observations": 32
+        },
+        "4": {
+            "score": 3,
+            "votes": 4,
+            "total_observations": 34
+        }
+    },
+    "V": {
+        "3": {
+            "score": 19,
+            "votes": 8,
+            "total_observations": 28
+        },
+        "4": {
+            "score": 28,
+            "votes": 8,
+            "total_observations": 38
+        },
+        "1": {
+            "score": 8,
+            "votes": 8,
+            "total_observations": 36
+        },
+        "2": {
+            "score": 11,
+            "votes": 2,
+            "total_observations": 4
+        }
+    },
+    "P": {
+        "2": {
+            "score": 39,
+            "votes": 2,
+            "total_observations": 24
+        },
+        "3": {
+            "score": 48,
+            "votes": 8,
+            "total_observations": 38
+        },
+        "4": {
+            "score": 54,
+            "votes": 7,
+            "total_observations": 38
+        }
+    },
+    "T": {
+        "1": {
+            "score": 7,
+            "votes": 6,
+            "total_observations": 21
+        },
+        "2": {
+            "score": 25,
+            "votes": 8,
+            "total_observations": 37
+        },
+        "3": {
+            "score": 33,
+            "votes": 8,
+            "total_observations": 36
+        },
+        "4": {
+            "score": 40,
+            "votes": 8,
+            "total_observations": 19
+        }
+    }
+}
